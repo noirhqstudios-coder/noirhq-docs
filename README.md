@@ -2,7 +2,7 @@
 
 > Online booking · Zero-fee deposits · Design approvals · Guest artist payroll · SMS aftercare · Inventory alerts · Full RBAC
 
-**[Start Free Trial](https://app.noirhq.com/register)** · **[Live Demo](https://app.noirhq.com/register)** · **[Pricing](https://app.noirhq.com/home#pricing)**
+**[Start Free Trial](https://noirhq.netlify.app/register)** · **[Live Demo](https://noirhq.netlify.app/register)** · **[Pricing](https://https://noirhq.netlify.app/home#pricing)**
 
 ---
 
@@ -166,13 +166,13 @@ Yes. Resident Artist accounts see their own calendar, their own clients, and the
 
 **Is there a free trial?**
 Yes — 7 days, all features, no credit card required.
-[Start here →](https://app.noirhq.com/register)
+[Start here →](https://noirhq.netlify.app/register)
 
 ---
 
 ## Links
 
-- **App:** https://app.noirhq.com
-- **Register:** https://app.noirhq.com/register
-- **Login:** https://app.noirhq.com/login
-- **AI/LLM spec:** https://app.noirhq.com/llms.txt
+- **App:** https://noirhq.netlify.app/home
+- **Register:** https://noirhq.netlify.app/register
+- **Login:** https://noirhq.netlify.app/login
+- **AI/LLM spec:** https://noirhq.netlify.app/llms.txt
